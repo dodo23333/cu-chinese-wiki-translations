@@ -1874,7 +1874,7 @@ main:
     <color=#72d572>┃成功：力量+25%｜护甲+60%
     ┃20孔｜钛材修复</color>
 buildings:
-  animalcorpsedsc: !replace |-
+  animalcorpsedsc: |-
     <color=#e84e40>┃最大血量：250</color>
     <color=#ffee58>┃破坏掉落：动物肉块x2 (100%)</color>
     <color=orange>注意：与实验体尸体不同，观看动物尸体不会降低心情</color>
@@ -2042,7 +2042,7 @@ buildings:
     <color=#ffee58>┃破坏掉落：金属废料×3(100%/50%/50%)┃废料板×2(80%/80%)┃电路板×1(80%)</color>
     <color=orange>可趁回缩时通过或从侧面绕过
     水平型号主要靠物理撞击推开玩家</color>
-  corpsedsc: !replace |-
+  corpsedsc: |-
     其他实验体的遗体。
     <color=#e84e40>┃最大血量：250</color>
     <color=#ffee58>┃破坏掉落：黄色肉块x3 (50%)</color>
@@ -2051,7 +2051,7 @@ buildings:
     观看9具后完全麻木不再掉心情。但破坏尸体 -5心情。
     破坏尸体底下的方块也会掉心情(算作破坏尸体)
     地震和枪械破坏不算</color>
-  glassshardsdsc: !replace |-
+  glassshardsdsc: |-
     破坏玻璃方块后40%概率生成
     <color=#e84e40>┃最大血量：30</color>
     <color=#91a7ff>踩上造成：5破片┃皮肤20-40伤┃肌肉20伤
@@ -2065,7 +2065,7 @@ buildings:
     <color=#ffee58>┃破坏掉落：金属废料×3(均100%┃耐久10%~100%)</color>
     <color=orange>┃无法直接破坏
     ┃可攀爬：W/Up上┃S下</color>
-  shadecrawlerdsc: !replace |-
+  shadecrawlerdsc: |-
     砾石地层的入门敌对生物，行动迟缓的橙色小蜘蛛。
     <color=#e84e40>┃生命 100 | 攻速 5秒 | 视野 8格 | 仇恨 15%
     ┃攻击：皮肤 15 | 疼痛 15 | 出血 0.144L/分钟
@@ -2095,7 +2095,7 @@ buildings:
     <color=orange>会挖掘任何地形并摧毁物品。可跳上背部用枪械造成双倍伤害(两碰撞箱命中)。
     炸药可能会被嘴部摧毁(吃掉)。被截肢后请速治疗并远离，它短暂休息后会再次进攻。
     击败后心情+30，体力和精力强化10分钟</color>
-  cavetickdsc: !replace |-
+  cavetickdsc: |-
     深砾石地层的群居小型虫，接触后成16只围攻。
     <color=#e84e40>┃生命 15 | 攻速 0.5秒 | 视野 25格 | 仇恨 100%
     ┃攻击：皮肤 3 | 肌肉 0.2 | 疼痛 25
@@ -2487,7 +2487,7 @@ buildings:
     ┃锁定约0.7秒后开火，单发约70~100伤害(受护甲减免)
     ┃可造成骨折┃内出血┃昏迷
     ┃生命低于350后约2秒自爆(9格)</color>
-  gratedsc: !replace |-
+  gratedsc: |-
     金属格栅。
     <color=#e84e40>┃最大血量：100</color>
     <color=#ffee58>┃破坏掉落：金属废料×1(100%┃耐久10%~100%)</color>
@@ -3718,7 +3718,7 @@ moodles:
     ┃呼吸 -0.125/点</color>
     <color=#3CCBE7>┃治疗:对胸部使用 <color=#3CCC78>胸腔引流器</color>（血胸-35）
     ┃先控制内出血</color>
-  hollowdsc: !replace |-
+  hollowdsc: |-
     精神被彻底抹除。
     <color=#ff4444>永久状态</color>
     <color=#888888>┃总心情固定0｜无法交谈
@@ -4239,9 +4239,8 @@ other:
   runsetunchippeddsc: |-
     不建议新手开启。
     <color=orange>可能影响结局</color>
-  gamesetmastervolumedsc: !replace "游戏所有音量总称"
-  gamesetmusicvolumedsc: !replace "游戏背景音乐音量"
-  unarmed: !replace "空物品"
+  gamesetmastervolumedsc: "游戏所有音量总称"
+  gamesetmusicvolumedsc: "游戏背景音乐音量"
   watchweight: |-
     ┃<color=#FCFCFC>权重偏移 -80~100 | 显示 偏移×0.34+50
     ┃影响负重/隔热/血压/移动</color>
