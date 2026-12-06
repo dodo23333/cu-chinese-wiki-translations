@@ -1,5 +1,5 @@
-name: <color=yellow>维基中文</color>
-version: v2.0
+name: <color=green>维基中文</color>
+version: v2.0.1
 description: |-
   <color=white>注意：本文件为民间社区增强翻译，并非 ORO 或 Orsoniks 官方作品。并且基础翻译来自简体中文，我们只在原基础上增加描述文本。</color>
 
@@ -8,7 +8,7 @@ description: |-
 
   <color=blue>再次感谢简中版制作组</color>
   <color=purple>所有数据信息均来自制作组解包或灰机wiki数据，保证准确率高</color>
-  当前版本2.0(2.0测试版2026-11-19)
+  当前版本2.0.1(2.0正式版2026-12-6)
 
   <color=orange>翻译项目(贡献或者反馈问题(issue&PR)进这里)：</color>
   <color=yellow>https://github.com/dodo23333/cu-chinese-wiki-translations</color>
@@ -1060,7 +1060,7 @@ main:
     ┃体重 +0.20kg
     ┃患病 +5 | 心情 -1.5</color>
     <color=#ffa726>┃腐败：3.33%/分钟</color>
-    <color=#ffee58>┃获取：交易/胶质怪掉落(开发中)</color>
+    <color=#ffee58>┃获取：破坏铅灌丛/脓血袋掉落/交易</color>
   cactusfleshdsc: |-
     <color=#72d572>┃食用效果：
     ┃饥饿 +4
@@ -1568,7 +1568,7 @@ main:
     ┃体温 -2.5°C</color>
     <color=#ffa726>┃消耗 50% 耐久</color>
     <color=#ffa726>┃腐败：20%/分钟</color>
-    <color=#ffee58>┃获取：交易(开发中物品)</color>
+    <color=#ffee58>┃获取：破坏寒霜草掉落×2</color>
     <color=orange>快速降温，适合治疗体温过高</color>
     <color=#ffa726>腐败极快，不宜长距离携带</color>
   hellucedsc: |-
@@ -1617,13 +1617,13 @@ main:
     ┃保温：40%
     ┃损耗系数：0.35</color>
     <color=#ffa726>┃腐败：1.67%/分钟</color>
-    <color=#ffee58>┃获取：雪地漫游者掉落(开发中)</color>
+    <color=#ffee58>┃获取：雪行者掉落</color>
   funguschunkdsc: |-
     <color=#72d572>┃食用效果：饥饿 +10，并触发随机效果：
     ┃可能包括：意识减半、体温±4.5°C、患病±20、辐射±3Gy、耐力±40、脑健康±2、血液±0.25L，甚至有呕血、瘫倒等。具体概率各异</color>
     <color=#ffa726>┃消耗 100% 耐久</color>
     <color=#ffa726>┃腐败：3.33%/分钟</color>
-    <color=#ffee58>┃获取：真菌巴加利掉落(开发中)</color>
+    <color=#ffee58>┃获取：破坏霜囊菌/穿刺菇/抓缠菇/弹力菇/辐光菇/蘑菇树/辐菌丛/蘑菇平台掉落</color>
   clottingmushdsc: |-
     <color=#72d572>┃外敷：
     ┃出血 -20%
@@ -1660,7 +1660,7 @@ main:
     在主手时可增加威胁商人成功率(沙丘除外)</color>
     卡壳：耐久50%=10%(最高)｜100%与0%均≈0.25%
     ┃沾水后120s内算潮湿状态┃潮湿固定+4.5%卡壳┃每开一枪最多判定3次
-    <color=##FFD54F>注意：50%耐久卡壳率最高！100%和0%反而是0.25%
+    <color=#FFD54F>注意：50%耐久卡壳率最高！100%和0%反而是0.25%
     我也不知道代码为什么这么写</color>
   rifledsc: |-
     <color=#91a7ff>┃单发伤害(生物)：102~138
@@ -1673,7 +1673,7 @@ main:
     在主手时可增加威胁商人成功率(沙丘除外)</color>
     卡壳：耐久50%=10%(最高)｜100%与0%均≈0.25%
     ┃沾水后120s内算潮湿状态┃潮湿固定+4.5%卡壳┃每开一枪最多判定3次
-    <color=##FFD54F>注意：50%耐久卡壳率最高！100%和0%反而是0.25%
+    <color=#FFD54F>注意：50%耐久卡壳率最高！100%和0%反而是0.25%
     我也不知道代码为什么这么写</color>
   shotgundsc: |-
     <color=#91a7ff>┃伤害(生物)：272~368(全中)┃单发弹丸34~46
@@ -1687,7 +1687,7 @@ main:
     在主手时可增加威胁商人成功率(沙丘除外)</color>
     卡壳：耐久50%=10%(最高)｜100%与0%均≈0.25%
     ┃沾水后120s内算潮湿状态┃潮湿固定+4.5%卡壳┃每开一枪最多判定3次
-    <color=##FFD54F>注意：50%耐久卡壳率最高！100%和0%反而是0.25%
+    <color=#FFD54F>注意：50%耐久卡壳率最高！100%和0%反而是0.25%
     我也不知道代码为什么这么写</color>
   9mmrounddsc: |-
     <color=#ffee58>┃获取：制作
@@ -1733,7 +1733,7 @@ main:
     卡壳：耐久50%=10%(最高)｜100%与0%均≈0.25%
     ┃沾水后120s内算潮湿状态┃潮湿固定+4.5%卡壳┃每开一枪最多判定3次
     <color=orange>注意该武器使用手枪弹匣而非步枪弹匣</color>
-    <color=##FFD54F>注意：50%耐久卡壳率最高！100%和0%反而是0.25%
+    <color=#FFD54F>注意：50%耐久卡壳率最高！100%和0%反而是0.25%
     我也不知道代码为什么这么写</color>
   casingdsc: |-
     <color=#ffee58>┃获取：1废料块→25弹壳 | 射击后掉落(半自动自动抛出，手动需拉栓)
@@ -1903,7 +1903,7 @@ main:
     <color=#91a7ff>┃容重比：0.00u/100mL</color>
     <color=#ffee58>┃获取：各层随机生成(不可制作/交易)</color>
     <color=orange>随机最高8种液体，可分离：用离心机分离损失1/3。
-    桶+液体交易上限50价值，过重时摔落伤害大大增加，版本v2.0
+    桶+液体交易上限50价值，过重时摔落伤害大大增加，版本v2.0.1
     长按投掷出去可进行反推力作用，重量越大后坐力越大(小心会受伤)</color>
   minifleshrebuilderdsc: |-
     <color=#72d572>┃头部使用：需装入≥3个物品
@@ -2112,11 +2112,11 @@ buildings:
     <color=orange>┃晶蚀空穴特殊水晶，不含普通水晶的随机效果
     ┃核心会腐败，约0.4~4分钟归零
     ┃归零时会生成2只显现体(终局实验室除外)</color>
-  crystalbigdsc: |-
+  crystalbigdsc: |
     <color=#e84e40>┃最大血量：350┃体型值：1.66</color>
     ┃破坏后无掉落
 
-  crystalmediumdsc: |-
+  crystalmediumdsc: |
     <color=#e84e40>┃最大血量：150┃体型值：1.0</color>
     ┃破坏后无掉落
 
@@ -2242,17 +2242,17 @@ buildings:
     ┃数值：半径 64格内第一个其他水晶
     ┃机制：交换位置/旋转┃不交换效果</color>
   crystalmedium: !replace 中水晶
-  crystalminidsc: |-
+  crystalminidsc: |
     <color=#e84e40>┃最大血量：25┃体型值：0.33</color>
     <color=orange>┃体型值低于0.4，必定无效果
     </color>┃破坏后无掉落
 
-  crystalmassivedsc: |-
+  crystalmassivedsc: |
     <color=#e84e40>┃最大血量：600┃体型值：3.0</color>
     ┃破坏后无掉落
 
   crystalmassive: !replace 巨大水晶
-  crystalsmalldsc: |-
+  crystalsmalldsc: |
     <color=#e84e40>┃最大血量：50┃体型值：0.66</color>
     ┃破坏后无掉落
 
@@ -2285,7 +2285,7 @@ buildings:
     <color=#ffee58>┃破坏掉落：植物纤维×2(100%/66%)
     ┃菌类块×3(75%/75%/25%)</color>
     <color=#91a7ff>┃生命低于150时喷发一次
-    ┃喷发：8格内体温-8┃雪量100┃向上速度+12</color>
+    ┃喷发：8格内体温-8┃血量100┃向上速度+12</color>
     <color=orange>喷发后描述变化，不再重复触发</color>
   containercratedsc: |-
     <color=#e84e40>┃最大血量：5000</color>
@@ -2597,7 +2597,7 @@ buildings:
     <color=#ffee58>┃破坏掉落：干燥植物纤维×2(100%/50%)</color>
     <color=orange>┃8格内每0.5秒向44°C插值1%
     ┃只影响玩家</color>
-  stalagmitedarkdsc: |-
+  stalagmitedarkdsc: |
     <color=#e84e40>┃最大血量：1000</color>
     <color=orange>┃安全装饰，不造成伤害
     </color>┃破坏后无掉落
