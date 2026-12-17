@@ -1,5 +1,5 @@
 name: <color=green>维基中文</color>
-version: v2.2.0
+version: v2.2.9
 description: |-
   <color=white>注意：本文件为民间社区增强翻译，并非 ORO 或 Orsoniks 官方作品。并且基础翻译来自简体中文，我们只在原基础上增加描述文本。</color>
 
@@ -8,7 +8,7 @@ description: |-
 
   <color=blue>再次感谢简中版制作组</color>
   <color=purple>所有数据信息均来自制作组解包或灰机wiki数据，保证准确率高</color>
-  当前版本2.2.0(2.2正式版2026-12-16)
+  当前版本2.2.9(2.2正式版2026-12-17)
 
   <color=orange>翻译项目(贡献或者反馈问题(issue&PR)进这里)：</color>
   <color=yellow>https://github.com/dodo23333/cu-chinese-wiki-translations</color>
@@ -1905,7 +1905,7 @@ main:
     <color=#91a7ff>┃容重比：0.00u/100mL</color>
     <color=#ffee58>┃获取：各层随机生成(不可制作/交易)</color>
     <color=orange>随机最高8种液体，可分离：用离心机分离损失1/3。
-    桶+液体交易上限50价值，过重时摔落伤害大大增加，版本v2.2.0
+    桶+液体交易上限50价值，过重时摔落伤害大大增加，版本v2.2.9
     长按投掷出去可进行反推力作用，重量越大后坐力越大(小心会受伤)</color>
   minifleshrebuilderdsc: |-
     <color=#72d572>┃头部使用：需装入≥3个物品
