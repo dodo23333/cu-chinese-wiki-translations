@@ -1,5 +1,5 @@
-name: <color=yellow>维基中文</color>
-version: v2.0
+name: <color=green>维基中文</color>
+version: v2.2.9
 description: |-
   <color=white>注意：本文件为民间社区增强翻译，并非 ORO 或 Orsoniks 官方作品。并且基础翻译来自简体中文，我们只在原基础上增加描述文本。</color>
 
@@ -8,7 +8,7 @@ description: |-
 
   <color=blue>再次感谢简中版制作组</color>
   <color=purple>所有数据信息均来自制作组解包或灰机wiki数据，保证准确率高</color>
-  当前版本2.0(2.0测试版2026-11-19)
+  当前版本2.2.9(2.2正式版2026-12-17)
 
   <color=orange>翻译项目(贡献或者反馈问题(issue&PR)进这里)：</color>
   <color=yellow>https://github.com/dodo23333/cu-chinese-wiki-translations</color>
@@ -436,7 +436,7 @@ main:
     ┃体重 +0.03kg</color>
     <color=#ffa726>┃消耗 50% 耐久</color>
     <color=#ffa726>┃腐败：8.33%/分钟</color>
-    <color=#ffee58>┃获取：破坏星叶杨/交易</color>
+    <color=#ffee58>┃获取：破坏地菱树/交易</color>
     <color=#ffa726>砾石层常见，腐败快，不宜久存</color>
   stonefruitcloseddsc: |-
     <color=#72d572>┃食用效果：
@@ -609,7 +609,7 @@ main:
     <color=#ffa726>┃消耗 20% 耐久</color>
     <color=#ffa726>┃腐败：0.20%/分钟</color>
     <color=#ffee58>┃获取：食物箱/空投舱/交易</color>
-    <color=orange>特点：极轻(0.10u)可放材料袋。增重效果显著，用于维持健康体重</color>
+    <color=orange>特点：极轻(0.10u)。增重效果显著，用于维持健康体重</color>
   fleshchunkdsc: |-
     <color=#72d572>┃食用效果：
     ┃饥饿 +14 | 心情 -0.1 | 体重 +0.41kg</color>
@@ -1060,7 +1060,7 @@ main:
     ┃体重 +0.20kg
     ┃患病 +5 | 心情 -1.5</color>
     <color=#ffa726>┃腐败：3.33%/分钟</color>
-    <color=#ffee58>┃获取：交易/胶质怪掉落(开发中)</color>
+    <color=#ffee58>┃获取：破坏铅灌丛/脓血袋掉落/交易</color>
   cactusfleshdsc: |-
     <color=#72d572>┃食用效果：
     ┃饥饿 +4
@@ -1174,7 +1174,8 @@ main:
     <color=#ffee58>┃获取：物资箱/空投舱/交易
     ┃制作(10)：5帆布+3细绳</color>
     <color=orange>早期优秀保暖装备，保温性能极佳</color>
-  mercscarfdsc: |-
+  mercscarfdsc: !replace |-
+    借由其中嵌入的芯片，这围巾能赋予佩戴者提供巨大的力量。它需要某种特殊的能量源，充能时间也很长...你一定要带着它，活着走出这洞穴。
     <color=#91a7ff>┃部位：颈部｜保温0.30
     ┃重量：0.20</color>
     <color=#ffaa00>┃隐藏物品｜配方需智力18
@@ -1568,7 +1569,7 @@ main:
     ┃体温 -2.5°C</color>
     <color=#ffa726>┃消耗 50% 耐久</color>
     <color=#ffa726>┃腐败：20%/分钟</color>
-    <color=#ffee58>┃获取：交易(开发中物品)</color>
+    <color=#ffee58>┃获取：破坏寒霜草掉落×2</color>
     <color=orange>快速降温，适合治疗体温过高</color>
     <color=#ffa726>腐败极快，不宜长距离携带</color>
   hellucedsc: |-
@@ -1617,13 +1618,13 @@ main:
     ┃保温：40%
     ┃损耗系数：0.35</color>
     <color=#ffa726>┃腐败：1.67%/分钟</color>
-    <color=#ffee58>┃获取：雪地漫游者掉落(开发中)</color>
+    <color=#ffee58>┃获取：雪行者掉落</color>
   funguschunkdsc: |-
     <color=#72d572>┃食用效果：饥饿 +10，并触发随机效果：
     ┃可能包括：意识减半、体温±4.5°C、患病±20、辐射±3Gy、耐力±40、脑健康±2、血液±0.25L，甚至有呕血、瘫倒等。具体概率各异</color>
     <color=#ffa726>┃消耗 100% 耐久</color>
     <color=#ffa726>┃腐败：3.33%/分钟</color>
-    <color=#ffee58>┃获取：真菌巴加利掉落(开发中)</color>
+    <color=#ffee58>┃获取：破坏霜囊菌/穿刺菇/抓缠菇/弹力菇/辐光菇/蘑菇树/辐菌丛/蘑菇平台掉落</color>
   clottingmushdsc: |-
     <color=#72d572>┃外敷：
     ┃出血 -20%
@@ -1660,7 +1661,7 @@ main:
     在主手时可增加威胁商人成功率(沙丘除外)</color>
     卡壳：耐久50%=10%(最高)｜100%与0%均≈0.25%
     ┃沾水后120s内算潮湿状态┃潮湿固定+4.5%卡壳┃每开一枪最多判定3次
-    <color=##FFD54F>注意：50%耐久卡壳率最高！100%和0%反而是0.25%
+    <color=#FFD54F>注意：50%耐久卡壳率最高！100%和0%反而是0.25%
     我也不知道代码为什么这么写</color>
   rifledsc: |-
     <color=#91a7ff>┃单发伤害(生物)：102~138
@@ -1673,7 +1674,7 @@ main:
     在主手时可增加威胁商人成功率(沙丘除外)</color>
     卡壳：耐久50%=10%(最高)｜100%与0%均≈0.25%
     ┃沾水后120s内算潮湿状态┃潮湿固定+4.5%卡壳┃每开一枪最多判定3次
-    <color=##FFD54F>注意：50%耐久卡壳率最高！100%和0%反而是0.25%
+    <color=#FFD54F>注意：50%耐久卡壳率最高！100%和0%反而是0.25%
     我也不知道代码为什么这么写</color>
   shotgundsc: |-
     <color=#91a7ff>┃伤害(生物)：272~368(全中)┃单发弹丸34~46
@@ -1687,7 +1688,7 @@ main:
     在主手时可增加威胁商人成功率(沙丘除外)</color>
     卡壳：耐久50%=10%(最高)｜100%与0%均≈0.25%
     ┃沾水后120s内算潮湿状态┃潮湿固定+4.5%卡壳┃每开一枪最多判定3次
-    <color=##FFD54F>注意：50%耐久卡壳率最高！100%和0%反而是0.25%
+    <color=#FFD54F>注意：50%耐久卡壳率最高！100%和0%反而是0.25%
     我也不知道代码为什么这么写</color>
   9mmrounddsc: |-
     <color=#ffee58>┃获取：制作
@@ -1733,7 +1734,7 @@ main:
     卡壳：耐久50%=10%(最高)｜100%与0%均≈0.25%
     ┃沾水后120s内算潮湿状态┃潮湿固定+4.5%卡壳┃每开一枪最多判定3次
     <color=orange>注意该武器使用手枪弹匣而非步枪弹匣</color>
-    <color=##FFD54F>注意：50%耐久卡壳率最高！100%和0%反而是0.25%
+    <color=#FFD54F>注意：50%耐久卡壳率最高！100%和0%反而是0.25%
     我也不知道代码为什么这么写</color>
   casingdsc: |-
     <color=#ffee58>┃获取：1废料块→25弹壳 | 射击后掉落(半自动自动抛出，手动需拉栓)
@@ -1886,6 +1887,7 @@ main:
   torchdsc: |-
     <color=#ffee58>┃制作(5)：2木棍+1绳子=1火把(0%)
     ┃修理(5)：1火把+1热源=1火把(100%)</color>
+    <color=orange>现在可以挂在皮带上，不占手持位，但不会亮┃用木屑生火，点一次火耗20%耐久 </color>
   lighterdsc: |-
     <color=#91a7ff>┃使用次数：约100次</color>
     <color=#ffee58>┃获取：食物箱/空投舱/交易</color>
@@ -1894,7 +1896,7 @@ main:
     ┃消耗100%耐久，获得随机毛绒玩偶+节日帽</color>
     <color=#ffee58>┃获取：物资箱/空投舱/交易</color>
     <color=orange>打开后可获得节日帽与一个随机玩偶</color>
-    <color=orange>仅在12月15日至31日刷新</color>
+    <color=orange>仅在12月10日至次年1月4日刷新</color>
   woodsandalsdsc: |-
     <color=#ffa726>┃腐败：1.67%/分钟</color>
     <color=#ffee58>┃获取：制作
@@ -1903,7 +1905,7 @@ main:
     <color=#91a7ff>┃容重比：0.00u/100mL</color>
     <color=#ffee58>┃获取：各层随机生成(不可制作/交易)</color>
     <color=orange>随机最高8种液体，可分离：用离心机分离损失1/3。
-    桶+液体交易上限50价值，过重时摔落伤害大大增加，版本v2.0
+    桶+液体交易上限50价值，过重时摔落伤害大大增加，版本v2.2.9
     长按投掷出去可进行反推力作用，重量越大后坐力越大(小心会受伤)</color>
   minifleshrebuilderdsc: |-
     <color=#72d572>┃头部使用：需装入≥3个物品
@@ -1913,6 +1915,21 @@ main:
     ┃但头部感染+50</color>
     ┃仅能修复头部器官
     ┃装入肉块时可发光
+  flaredsc: |-
+    <color=#91a7ff>┃照明：半径28~38格（火焰闪烁，强度1.5~2.5）</color>
+    <color=#ffa726>┃耐久消耗：3.33%/分钟(启用中，约30分钟燃尽)</color>
+    <color=#ffee58>┃获取：交易
+    ┃制作(11)：2易燃粉末+1废料管+1塑料块+1炭条+20mL生化流体+1(可捶打)</color>
+    <color=orange>可挂在皮带上；常亮，重量随燃尽下降（最低0.1u）</color>
+  cookedanimalfleshdsc: |-
+    <color=#72d572>┃食用效果：
+    ┃饥饿 +8.5
+    ┃体重 +0.34kg</color>
+    <color=#ffa726>┃消耗 100% 耐久</color>
+    <color=#ffa726>┃腐败：2%/分钟</color>
+    <color=#ffee58>┃获取：交易
+    ┃制作(1)：1(热源)+1动物肉块(>=20%)</color>
+    <color=orange>比生肉更饱腹，且不患病、不掉心情</color>
 buildings:
   lifepodheaterdsc: |-
     <color=orange>维生舱加热模式下会将体温拉到39°C，降温模式下会将体温拉到33°C
@@ -2112,11 +2129,11 @@ buildings:
     <color=orange>┃晶蚀空穴特殊水晶，不含普通水晶的随机效果
     ┃核心会腐败，约0.4~4分钟归零
     ┃归零时会生成2只显现体(终局实验室除外)</color>
-  crystalbigdsc: |-
+  crystalbigdsc: |
     <color=#e84e40>┃最大血量：350┃体型值：1.66</color>
     ┃破坏后无掉落
 
-  crystalmediumdsc: |-
+  crystalmediumdsc: |
     <color=#e84e40>┃最大血量：150┃体型值：1.0</color>
     ┃破坏后无掉落
 
@@ -2242,17 +2259,17 @@ buildings:
     ┃数值：半径 64格内第一个其他水晶
     ┃机制：交换位置/旋转┃不交换效果</color>
   crystalmedium: !replace 中水晶
-  crystalminidsc: |-
+  crystalminidsc: |
     <color=#e84e40>┃最大血量：25┃体型值：0.33</color>
     <color=orange>┃体型值低于0.4，必定无效果
     </color>┃破坏后无掉落
 
-  crystalmassivedsc: |-
+  crystalmassivedsc: |
     <color=#e84e40>┃最大血量：600┃体型值：3.0</color>
     ┃破坏后无掉落
 
   crystalmassive: !replace 巨大水晶
-  crystalsmalldsc: |-
+  crystalsmalldsc: |
     <color=#e84e40>┃最大血量：50┃体型值：0.66</color>
     ┃破坏后无掉落
 
@@ -2285,7 +2302,7 @@ buildings:
     <color=#ffee58>┃破坏掉落：植物纤维×2(100%/66%)
     ┃菌类块×3(75%/75%/25%)</color>
     <color=#91a7ff>┃生命低于150时喷发一次
-    ┃喷发：8格内体温-8┃雪量100┃向上速度+12</color>
+    ┃喷发：8格内体温-8┃血量100┃向上速度+12</color>
     <color=orange>喷发后描述变化，不再重复触发</color>
   containercratedsc: |-
     <color=#e84e40>┃最大血量：5000</color>
@@ -2306,7 +2323,8 @@ buildings:
     <color=#e84e40>┃最大血量：30</color>
     <color=#91a7ff>踩上造成：5破片┃皮肤20-40伤┃肌肉20伤
     ┃出血0.075-0.3L/分钟┃80%疼痛┃70%肾上腺素</color>
-    <color=orange>穿足部装备可避免伤害</color>
+    <color=orange>穿足部装备可避免伤害
+    <color=#91a7ff>假肢踩上造成：皮肤 -10┃玻璃片自爆</color>
   sandvinedsc: |-
     <color=orange>从天花板垂到地面，可攀爬或用来缓冲坠落。藤蔓越粗越容易攀爬。无法被破坏</color>
   spicevinedsc: |-
@@ -2597,7 +2615,7 @@ buildings:
     <color=#ffee58>┃破坏掉落：干燥植物纤维×2(100%/50%)</color>
     <color=orange>┃8格内每0.5秒向44°C插值1%
     ┃只影响玩家</color>
-  stalagmitedarkdsc: |-
+  stalagmitedarkdsc: |
     <color=#e84e40>┃最大血量：1000</color>
     <color=orange>┃安全装饰，不造成伤害
     </color>┃破坏后无掉落
@@ -2758,7 +2776,8 @@ buildings:
     ┃徒手攻击→布娃娃┃持续切割建筑50/s
     ┃每次伤肢：自身生命-10后×0.25</color>
     <color=#ffee58>┃破坏掉落：金属废料×2(100%┃耐久20%~100%)</color>
-    <color=orange>物品碰撞：耐久-80%┃自身生命-5后×0.5
+    <color=orange>物品碰撞：耐久-80%┃自身生命-5后×0.66
+    动物碰撞：-80生命┃击飞
     固定陷阱，持续发出噪音</color>
   ceilingryedsc: |-
     <color=#e84e40>┃最大血量：100</color>
@@ -3960,6 +3979,12 @@ other:
   runsetunchippeddsc: |-
     不建议新手开启。
     <color=orange>可能影响结局</color>
+
+    <color=#90caf9>┃机制：医疗面板HUD体征整体隐藏；超时惩罚判定会检查此开关，开启时永远不会被辐射线追杀。</color>
+    <color=#bdbdbd>┃范围：开 / 关</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 关┃轻松 关┃天堂 关┃
+    ┃荒凉 关┃无芯片 开┃无尽 关┃</color>
   strengthdsc: |-
     ┃每升1等级：
     ┃近战伤害 +3.34%
@@ -4083,7 +4108,7 @@ other:
     ┃价格区间：绿色0.7┃黄色1.0┃红色1.5</color>
   icecreamdsc: |-
     ┃食用效果(每100mL)：饥饿 +6┃体重 +0.4kg┃口渴 +6┃心情 +1.5┃患病 +1.5
-    ┃体温＞28.5°C时(持续15秒)：体温 -0.2/s
+    ┃体温＞28.5°C时(100mL=15秒)：体温 -0.2/s
   radwater: ？
   radwaterdsc: |-
     ┃饮用(每100mL)：口渴 +9┃体温 -0.2°C┃辐射 +0.35/s(45秒)
@@ -4095,8 +4120,7 @@ other:
     ┃饮用(每100mL)：口渴 +9┃体重 +0.02kg┃体温 -0.1°C┃心情 -1.5┃患病 -2.5
   applejuicedsc: |-
     ┃饮用(每100mL)：口渴 +9┃体重 +0.03kg┃体温 -0.3°C┃心情 +1
-  hotsaucedsc: |-
-    ┃饮用(每100mL)：口渴 +4┃饥饿 +5┃体重 +0.68kg┃患病 +3┃头部疼痛 +12┃体温＜41°C时(持续25秒)：体温 +0.2/s
+  hotsaucedsc: "┃饮用(每100mL)：口渴 +4┃饥饿 +5┃体重 +0.68kg┃患病 +3┃头部疼痛 +12┃体温＜41°C时(100mL=25秒)：体温 +0.2/s"
   chloroformdsc: |-
     ┃饮用(每100mL)：持续180秒意识以8/s向0靠近
     ┃注射(每100mL)：持续180秒意识以8/s向0靠近
@@ -4545,8 +4569,14 @@ other:
     </color><color=#ff4444>┃极度罕见的水晶！</color>
   gamesetmastervolumedsc: |-
     游戏所有音量总称
+
+    <color=#90caf9>┃机制：全局音量 0~100%。</color>
+    <color=#a5d6a7>┃范围 0~100%，默认 100%</color>
   gamesetmusicvolumedsc: |-
     游戏背景音乐音量
+
+    <color=#90caf9>┃机制：背景音乐 0~100%。</color>
+    <color=#a5d6a7>┃范围 0~100%，默认 45%</color>
   indifferenttip: !replace 正常价格并+4好感度
   outdatedwarning: !replace |-
 
@@ -4561,6 +4591,479 @@ other:
     或打开翻译文件，将第4行【version: X.X.X】改为当前游戏版本，以消除此提示</color>
 
     <color=#3CCC78>更新地址：https://sps.yy-gp.com/h2ze0/index.html</color>
+  runsetendlessdsc: |-
+
+    <color=#90caf9>┃机制：循环不重置倍率：每层陷阱倍率 +0.06、物资倍率 x0.95（取各自的默认值）；无法开启雇佣兵结局。</color>
+    <color=#bdbdbd>┃范围：开 / 关</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 关┃轻松 关┃天堂 关┃
+    ┃荒凉 关┃无芯片 关┃无尽 开┃</color>
+    <color=#ffab91>┃提示：与你设置的陷阱增长/物资衰减联动</color>
+  runsetbaselootdensitydsc: |-
+
+    <color=#90caf9>┃机制：每层物资密度 = 该值 x 层数累计物资倍率。影响：箱子（医疗/物资/食物/空投舱）、结构物（钢桥/木结构/钢构件/货舱/生物容器/医疗建筑/砖块掩体等）、尸体（实验体/动物）、维生舱（含残骸）、离子加热器、核心水晶、部分植物（脓血袋/炮果草等），以及地面散落物（绷带/巨大肉块/迷你桶/屎/旧布条等）。不影响矿石、陷阱与敌人。</color>
+    <color=#bdbdbd>┃范围：0~2x</color><color=#ff5252>┃←越难</color><color=#69f0ae>   容易→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 1x┃轻松 1.15x┃天堂 1.5x┃
+    ┃荒凉 0.4x┃无芯片 1x┃无尽 1x┃</color>
+  runsetlootmultiplierdsc: |-
+
+    <color=#90caf9>┃机制：进入下一层时累计物资倍率 x 该值；例 0.95 → 第 n 层约 0.95 的 (n-1) 次方。</color>
+    <color=#bdbdbd>┃范围：0~1x</color><color=#ff5252>┃←越难</color><color=#69f0ae>   容易→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 1x┃轻松 1x┃天堂 1x┃
+    ┃荒凉 1x┃无芯片 1x┃无尽 0.95x┃</color>
+  runsetbasetrapdensitydsc: |-
+
+    <color=#90caf9>┃机制：每层陷阱密度 = 该值 x 层数累计陷阱倍率。影响：陷阱（穿刺陷阱/捕兽夹/地雷/枪地雷/铁丝网/弹跳板/老旧旋刃风扇/线圈/音波炮/活塞机/圆锯片/炮塔/钟乳石/冰锥/间歇泉/岩浆间歇泉）、生物与敌人（暗影爬行者/洞穴蜱虫/巨型蜱虫/棘背兽/雪行者/沙行兽/抓缠草/抓缠菇/穿刺菇/激光无人机)/废弃燃料，以及落盖菇/香蕉草/冰笋。不影响箱子、尸体、散落物与普通植被（水芦/石生花/铅灌丛/蘑菇类等）。</color>
+    <color=#bdbdbd>┃范围：0~3x</color><color=#69f0ae>┃←容易</color><color=#ff5252>   越难→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 1x┃轻松 0.8x┃天堂 0.35x┃
+    ┃荒凉 1.5x┃无芯片 1x┃无尽 1x┃</color>
+  runsettrapincreasedsc: |-
+
+    <color=#90caf9>┃机制：进入下一层时累计陷阱倍率 += 该值；例 0.06x → 1x→1.06x→1.12x→…</color>
+    <color=#bdbdbd>┃范围：0~1x</color><color=#69f0ae>┃←容易</color><color=#ff5252>   越难→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 0x┃轻松 0x┃天堂 0x┃
+    ┃荒凉 0x┃无芯片 0x┃无尽 0.06x┃</color>
+  runsettimelimitdsc: |-
+
+    <color=#90caf9>┃机制：单层时限(秒) = 该值 x 60；已停留超过上限且非教学、非第10层、未开未植入芯片时激活辐射线；倒计时 = 上限 - 已用。</color>
+    <color=#bdbdbd>┃范围：5~300m（整数）</color><color=#ff5252>┃←越难</color><color=#69f0ae>   容易→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 60m┃轻松 120m┃天堂 180m┃
+    ┃荒凉 60m┃无芯片 300m┃无尽 60m┃</color>
+  runsetstartingsuppliesdsc: |-
+
+    <color=#90caf9>┃机制：无：空；应急手电筒：满电应急灯(3号栏)；初始装备包：提灯(3)+狗粮(4)+水瓶(5)+垃圾袋(1)。</color>
+    <color=#bdbdbd>┃范围：一无所有 / 应急手电筒 / 初始装备包</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 应急手电筒┃轻松 初始装备包┃天堂 初始装备包┃
+    ┃荒凉 一无所有┃无芯片 一无所有┃无尽 应急手电筒┃</color>
+  runsetenemystrengthdsc: |-
+
+    <color=#90caf9>┃机制：敌人力量倍率 = 该值。</color>
+    <color=#bdbdbd>┃范围：0.2~2x</color><color=#69f0ae>┃←容易</color><color=#ff5252>   越难→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 1x┃轻松 0.75x┃天堂 0.5x┃
+    ┃荒凉 1x┃无芯片 1x┃无尽 1x┃</color>
+  runsetxpgaindsc: |-
+
+    <color=#90caf9>┃机制：直接乘到力量 / 韧性 / 智力三项获得的经验上。</color>
+    <color=#bdbdbd>┃范围：0~5x</color><color=#ff5252>┃←越难</color><color=#69f0ae>   容易→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 1x┃轻松 1.15x┃天堂 1.25x┃
+    ┃荒凉 1x┃无芯片 1x┃无尽 1x┃</color>
+  runsetmetabolismratedsc: |-
+
+    <color=#90caf9>┃机制：基础饥饿速度 = 每秒 /23 x 该值；口渴、患病恢复、体重等代谢类同步乘该值。</color>
+    <color=#bdbdbd>┃范围：0.1~2x</color><color=#69f0ae>┃←容易</color><color=#ff5252>   越难→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 1x┃轻松 0.7x┃天堂 0.7x┃
+    ┃荒凉 1x┃无芯片 1x┃无尽 1x┃</color>
+  runsethealingratedsc: |-
+
+    <color=#90caf9>┃机制：各类恢复速度 x 该值；睡眠时再 x1.4。</color>
+    <color=#bdbdbd>┃范围：0.1~3x</color><color=#ff5252>┃←越难</color><color=#69f0ae>   容易→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 1x┃轻松 1.2x┃天堂 1.5x┃
+    ┃荒凉 1x┃无芯片 1x┃无尽 1x┃</color>
+  runsetfracturepaindsc: |-
+
+    <color=#90caf9>┃机制：骨折/脱臼肢体活动时疼痛 x 该值。</color>
+    <color=#bdbdbd>┃范围：0~1.5x</color><color=#69f0ae>┃←容易</color><color=#ff5252>   越难→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 1x┃轻松 0.67x┃天堂 0.4x┃
+    ┃荒凉 1.25x┃无芯片 1x┃无尽 1x┃</color>
+  runsetbleedratedsc: |-
+
+    <color=#90caf9>┃机制：流血速度 x 该值（先经血液粘稠度修正）。</color>
+    <color=#bdbdbd>┃范围：0.2~2x</color><color=#69f0ae>┃←容易</color><color=#ff5252>   越难→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 1x┃轻松 0.75x┃天堂 0.7x┃
+    ┃荒凉 1x┃无芯片 1x┃无尽 1x┃</color>
+  runsetinfectionspeeddsc: |-
+
+    <color=#90caf9>┃机制：感染累积每秒 = 感染速度 x 该值 / 60；消毒消耗、败血症同步。</color>
+    <color=#bdbdbd>┃范围：0.1~3x</color><color=#69f0ae>┃←容易</color><color=#ff5252>   越难→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 1x┃轻松 0.7x┃天堂 0.5x┃
+    ┃荒凉 1x┃无芯片 1x┃无尽 1x┃</color>
+  runsetinfectionchancedsc: |-
+
+    <color=#90caf9>┃机制：每 40 秒判定：随机值 < 感染几率 x 该值（再乘体质修正）；辐射致病同理。</color>
+    <color=#bdbdbd>┃范围：0~3x</color><color=#69f0ae>┃←容易</color><color=#ff5252>   越难→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 1x┃轻松 0.75x┃天堂 0.75x┃
+    ┃荒凉 1x┃无芯片 1x┃无尽 1x┃</color>
+  runsetfibrillationratedsc: |-
+
+    <color=#90caf9>┃机制：室颤进度每秒 += 时间 x 该值（满足条件时再 x3）。</color>
+    <color=#bdbdbd>┃范围：0.1~3x</color><color=#69f0ae>┃←容易</color><color=#ff5252>   越难→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 1x┃轻松 0.8x┃天堂 0.6x┃
+    ┃荒凉 1x┃无芯片 1x┃无尽 1x┃</color>
+  runsetbonuslimbarmordsc: |-
+
+    <color=#90caf9>┃机制：护甲因子 = 1 + 该值 + 其他加成；受伤 = 原伤害 / 因子（1 即减半）。生成后前 5 秒额外 +10。</color>
+    <color=#bdbdbd>┃范围：0~4</color><color=#ff5252>┃←越难</color><color=#69f0ae>   容易→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 0┃轻松 0┃天堂 0.25┃
+    ┃荒凉 0┃无芯片 0┃无尽 0┃</color>
+  runsetstaminaregendsc: |-
+
+    <color=#90caf9>┃机制：体力恢复公式整体 x 该值。</color>
+    <color=#bdbdbd>┃范围：0.5~2x</color><color=#ff5252>┃←越难</color><color=#69f0ae>   容易→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 1x┃轻松 1.1x┃天堂 1.2x┃
+    ┃荒凉 1x┃无芯片 1x┃无尽 1x┃</color>
+  runsetattackdamagedsc: |-
+
+    <color=#90caf9>┃机制：近战伤害（含结构伤害）x 该值。</color>
+    <color=#bdbdbd>┃范围：0.2~3x</color><color=#ff5252>┃←越难</color><color=#69f0ae>   容易→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 1x┃轻松 1x┃天堂 1.5x┃
+    ┃荒凉 1x┃无芯片 1x┃无尽 1x┃</color>
+  runsetinsulationmultiplierdsc: |-
+
+    <color=#90caf9>┃机制：隔热/保温效果 x 该值（越低，环境温度对体温影响越大）。</color>
+    <color=#bdbdbd>┃范围：0.5~2x</color><color=#ff5252>┃←越难</color><color=#69f0ae>   容易→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 1x┃轻松 1.15x┃天堂 1.3x┃
+    ┃荒凉 1x┃无芯片 1x┃无尽 1x┃</color>
+  runsetstrokesdsc: |-
+
+    <color=#90caf9>┃机制：中风进度每秒 += 0.1333 x（开 +1 / 关 -1）；关闭时会回落。</color>
+    <color=#bdbdbd>┃范围：开 / 关</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 开┃轻松 开┃天堂 开┃
+    ┃荒凉 开┃无芯片 开┃无尽 开┃</color>
+  runsetbraindamagefxdsc: |-
+
+    <color=#90caf9>┃机制：脑健康 < 95 后每 30 秒判定一次；关闭则不发作。</color>
+    <color=#bdbdbd>┃范围：开 / 关</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 开┃轻松 开┃天堂 开┃
+    ┃荒凉 开┃无芯片 开┃无尽 开┃</color>
+  runsetcrushdepth: !replace "开启压溃深度伤害"
+  runsetcrushdepthdsc: !replace |-
+    决定你在超过「压溃深度」后是否会持续累积气压伤害。
+
+    <color=#90caf9>┃机制：仅第9层(下半)/第10层：气压伤 +0.066/秒（睡眠不增，携货归零）；>65 听力-0.25/秒、胸痛+1.5/秒；>100 胸肌-0.33/秒等。关闭时气压伤封顶 50，不再进入重伤。</color>
+    <color=#bdbdbd>┃范围：开 / 关</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 开┃轻松 关┃天堂 关┃
+    ┃荒凉 开┃无芯片 开┃无尽 开┃</color>
+  runsetinfinitelaststanddsc: |-
+
+    <color=#90caf9>┃机制：触发后不消耗本局判定次数，可重复触发。</color>
+    <color=#bdbdbd>┃范围：开 / 关</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 关┃轻松 关┃天堂 开┃
+    ┃荒凉 关┃无芯片 关┃无尽 关┃</color>
+  runsetmoodnormalizationratedsc: |-
+
+    <color=#90caf9>┃机制：每秒向 0 移动：负心情 x1.0、正心情 x0.5（另一处 x0.75），再 x0.01 x 该值。</color>
+    <color=#bdbdbd>┃范围：0~3x</color><color=#ff5252>┃←越难</color><color=#69f0ae>   容易→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 1x┃轻松 1.25x┃天堂 1.25x┃
+    ┃荒凉 0.5x┃无芯片 1x┃无尽 1x┃</color>
+  runsetforcesleepdsc: |-
+
+    <color=#90caf9>┃机制：精力耗尽时：开→强制入睡；关→不强制。</color>
+    <color=#bdbdbd>┃范围：开 / 关</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 开┃轻松 关┃天堂 关┃
+    ┃荒凉 开┃无芯片 开┃无尽 开┃</color>
+  runsetlowmoodeventsdsc: |-
+
+    <color=#90caf9>┃机制：总情绪 ≤ -70 且开启时才会触发低情绪事件。</color>
+    <color=#bdbdbd>┃范围：开 / 关</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 开┃轻松 开┃天堂 开┃
+    ┃荒凉 开┃无芯片 开┃无尽 开┃</color>
+  runsetliquidpushingdsc: |-
+
+    <color=#90caf9>┃机制：液体推力系统总开关。</color>
+    <color=#bdbdbd>┃范围：开 / 关</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 开┃轻松 开┃天堂 关┃
+    ┃荒凉 开┃无芯片 开┃无尽 开┃</color>
+  runsetdisfigurementdsc: |-
+
+    <color=#90caf9>┃机制：关闭后头部受伤不会造成眼/下颌缺失。</color>
+    <color=#bdbdbd>┃范围：开 / 关</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 开┃轻松 开┃天堂 开┃
+    ┃荒凉 开┃无芯片 开┃无尽 开┃</color>
+  runsetsleepcyclespeeddsc: |-
+
+    <color=#90caf9>┃机制：清醒精力消耗 x 该值；睡眠精力恢复也 x 该值。</color>
+    <color=#bdbdbd>┃范围：0.1~2x</color><color=#69f0ae>┃←容易</color><color=#ff5252>   越难→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 1x┃轻松 1x┃天堂 1x┃
+    ┃荒凉 1x┃无芯片 1x┃无尽 1x┃</color>
+  runsetencumbrancecapdsc: |-
+
+    <color=#90caf9>┃机制：负重上限 =（11 + 体重偏移修正 - 患病x0.025 + 饥饿/口渴修正）x 该值。</color>
+    <color=#bdbdbd>┃范围：0.5~3x</color><color=#ff5252>┃←越难</color><color=#69f0ae>   容易→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 1x┃轻松 1x┃天堂 1.5x┃
+    ┃荒凉 1x┃无芯片 1x┃无尽 1x┃</color>
+  runsetnosleeprestrictionsdsc: |-
+
+    <color=#90caf9>┃机制：睡眠前置判定直接放行。</color>
+    <color=#bdbdbd>┃范围：开 / 关</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 关┃轻松 关┃天堂 关┃
+    ┃荒凉 关┃无芯片 关┃无尽 关┃</color>
+  runsettraderchancedsc: |-
+
+    <color=#90caf9>┃机制：每层生成维生舱时：随机值 < 该值x0.01 → 幸存者(1~3号随机)，否则普通舱箱。</color>
+    <color=#bdbdbd>┃范围：0~100%</color><color=#ff5252>┃←越难</color><color=#69f0ae>   容易→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 33%┃轻松 33%┃天堂 50%┃
+    ┃荒凉 10%┃无芯片 33%┃无尽 33%┃</color>
+  runsettraderitemamountdsc: |-
+
+    <color=#90caf9>┃机制：商品数 = 四舍五入(随机 2~8 x 该值)；角色2 再 x0.66。</color>
+    <color=#bdbdbd>┃范围：0.2~3x</color><color=#ff5252>┃←越难</color><color=#69f0ae>   容易→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 1x┃轻松 1x┃天堂 1.25x┃
+    ┃荒凉 3x┃无芯片 1x┃无尽 1x┃</color>
+  runsettraderrepoffsetdsc: |-
+
+    <color=#90caf9>┃机制：初次见面好感度 += 该值（另加智力修正等）。</color>
+    <color=#bdbdbd>┃范围：-100~100</color><color=#ff5252>┃←越难</color><color=#69f0ae>   容易→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 0┃轻松 15┃天堂 25┃
+    ┃荒凉 -10┃无芯片 0┃无尽 0┃</color>
+  runsetitemdecayratedsc: |-
+
+    <color=#90caf9>┃机制：每分钟损耗% = (100 / 腐坏时间(分钟)) x 该值；潮湿再 x6。例：30分钟的食品 1x = 3.33%/分钟，2x = 6.67%；设 0 则不再腐坏/掉耐久。</color>
+    <color=#bdbdbd>┃范围：0~3x</color><color=#69f0ae>┃←容易</color><color=#ff5252>   越难→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 1x┃轻松 0.75x┃天堂 0.5x┃
+    ┃荒凉 1x┃无芯片 1x┃无尽 1x┃</color>
+  runsetlayermodifierchancedsc: |-
+
+    <color=#90caf9>┃机制：每层随机值 < 该值x0.01 时抽 1 个效果生效（共19种：多雾/炎热/酷热/寒冷/严寒/积水/干涸/多雨/虫害/辐射/耀斑/失重/光亮/富氧/抗菌/地质稳定/秀丽/可怖/矿物富集）。</color>
+    <color=#bdbdbd>┃范围：0~100%</color><color=#69f0ae>┃←容易</color><color=#ff5252>   越难→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 40%┃轻松 20%┃天堂 10%┃
+    ┃荒凉 100%┃无芯片 40%┃无尽 40%┃</color>
+  runsettimebetweenearthquakesdsc: |-
+
+    <color=#90caf9>┃机制：每次地震后，下次延迟 = 随机 600~1750 秒 x 该值；每轮地震 10% 为强震。</color>
+    <color=#bdbdbd>┃范围：0.1~5x</color><color=#ff5252>┃←越难</color><color=#69f0ae>   容易→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 1x┃轻松 1.5x┃天堂 2x┃
+    ┃荒凉 0.8x┃无芯片 1x┃无尽 1x┃</color>
+  runsettemperatureoffsetdsc: |-
+
+    <color=#90caf9>┃机制：直接叠加到每层环境温度曲线（曲线按深度计算后再偏移）。</color>
+    <color=#bdbdbd>┃范围：-80~50°C（整数）</color><color=#ff5252>┃←越难</color><color=#69f0ae>   容易→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 0°C┃轻松 0°C┃天堂 0°C┃
+    ┃荒凉 -15°C┃无芯片 0°C┃无尽 0°C┃</color>
+  runsetallowlayerendmovementdsc: |-
+
+    <color=#90caf9>┃机制：到达层底入口（存档区）后：关闭时玩家被强制停止移动，开启时可自由活动。</color>
+    <color=#bdbdbd>┃范围：开 / 关</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 关┃轻松 关┃天堂 开┃
+    ┃荒凉 关┃无芯片 关┃无尽 关┃</color>
+  runseteldercountdsc: |-
+
+    <color=#90caf9>┃机制：第5层生成时数量 = 四舍五入(该值) 只；缺失时回退 3 只。</color>
+    <color=#bdbdbd>┃范围：0~12（整数）</color><color=#69f0ae>┃←容易</color><color=#ff5252>   越难→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 3┃轻松 2┃天堂 1┃
+    ┃荒凉 4┃无芯片 3┃无尽 3┃</color>
+  runsetlockpickprecisiondsc: |-
+
+    <color=#90caf9>┃机制：判定：|指针 - 正确角度| < 当前精度 → 完全对准(满速)；否则进度 = 1 - 差值/90。界面精度 = 精度x2 度；本设置 = 基础精度 x 该值。</color>
+    <color=#bdbdbd>┃范围：0.5~3x</color><color=#ff5252>┃←越难</color><color=#69f0ae>   容易→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 1x┃轻松 1.5x┃天堂 2.5x┃
+    ┃荒凉 1x┃无芯片 1x┃无尽 1x┃</color>
+  runsetambientlightdsc: |-
+
+    <color=#90caf9>┃机制：环境光强度：漆黑 0 / 勉强可见 0.12 / 明亮 0.4；双目缺失或控制台「全亮」时强制 0.7。</color>
+    <color=#bdbdbd>┃范围：漆黑一片 / 勉强可见 / 明亮</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 漆黑一片┃轻松 勉强可见┃天堂 明亮┃
+    ┃荒凉 漆黑一片┃无芯片 漆黑一片┃无尽 漆黑一片┃</color>
+  runsetoreamountdsc: |-
+
+    <color=#90caf9>┃机制：锈铜矿：矿簇数 = 四舍五入(区块数/2 x 该值)，每簇随机游走 1~25 步落格。钛铁矿：第5层起，累计格数 > 1024/该值 后每格 0.1% 生成并清零。设 0 则都不生成；两矿会覆盖原方块。</color>
+    <color=#bdbdbd>┃范围：0~3x</color><color=#ff5252>┃←越难</color><color=#69f0ae>   容易→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 1x┃轻松 1x┃天堂 1x┃
+    ┃荒凉 0.5x┃无芯片 1x┃无尽 1x┃</color>
+  runsetminigamehandshakedsc: |-
+
+    <color=#90caf9>┃机制：手部抖动强度 = 该值；疼痛时幅度放大。</color>
+    <color=#bdbdbd>┃范围：0~2x</color><color=#69f0ae>┃←容易</color><color=#ff5252>   越难→┃</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 1x┃轻松 0.66x┃天堂 0.2x┃
+    ┃荒凉 2x┃无芯片 1x┃无尽 1x┃</color>
+  runsetpermanentaddictiondsc: |-
+
+    <color=#90caf9>┃机制：阿片值 40、耐受/受体 40，永久成瘾无法戒断，必须持续服用阿片类。</color>
+    <color=#bdbdbd>┃范围：开 / 关</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 关┃轻松 关┃天堂 关┃
+    ┃荒凉 关┃无芯片 关┃无尽 关┃</color>
+  runsetmindwipeddsc: |-
+
+    <color=#90caf9>┃机制：开局智力 = 0、智力经验清零。</color>
+    <color=#bdbdbd>┃范围：开 / 关</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 关┃轻松 关┃天堂 关┃
+    ┃荒凉 关┃无芯片 关┃无尽 关┃</color>
+  runsetzeroskillsdsc: |-
+
+    <color=#90caf9>┃机制：开局三项属性归 0、经验清零。</color>
+    <color=#bdbdbd>┃范围：开 / 关</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 关┃轻松 关┃天堂 关┃
+    ┃荒凉 关┃无芯片 关┃无尽 关┃</color>
+  runsetblinddsc: |-
+
+    <color=#90caf9>┃机制：开局双眼缺失且不会愈合</color>
+    <color=#bdbdbd>┃范围：开 / 关</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 关┃轻松 关┃天堂 关┃
+    ┃荒凉 关┃无芯片 关┃无尽 关┃</color>
+  runsetamputeedsc: |-
+
+    <color=#90caf9>┃机制：开局给四个肢体装配木制假肢。</color>
+    <color=#bdbdbd>┃范围：开 / 关</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 关┃轻松 关┃天堂 关┃
+    ┃荒凉 关┃无芯片 关┃无尽 关┃</color>
+  runsetimmortalsnaildsc: |-
+
+    <color=#90caf9>┃机制：开局出现「观察者」（生成新层/过场/强制行走时隐藏），每帧朝玩家移动：1 格/秒，>32 格时 x3；昏迷时停住。<15 格屏幕泛红；<3 格触发：笑声 → 意识归零 → 随机断肢（若为假肢则双臂肌肉归零、头皮肤归零、出血 60、毁容、摘除双眼）。</color>
+    <color=#bdbdbd>┃范围：开 / 关</color>
+    <color=#a5d6a7>┃默认数值：
+    ┃艰难 关┃轻松 关┃天堂 关┃
+    ┃荒凉 关┃无芯片 关┃无尽 关┃</color>
+    <color=#ffab91>┃提示：只要醒着它就会前进，别让它贴近</color>
+  gamesetfullscreendsc: |-
+
+    <color=#90caf9>┃机制：切换显示模式（全屏=无边框全屏）。</color>
+    <color=#a5d6a7>┃默认 开</color>
+  gamesetvsyncdsc: |-
+
+    <color=#90caf9>┃机制：同步计数 = 1（开）/ 0（关）；开启时由显示器刷新率控制帧率。</color>
+    <color=#a5d6a7>┃默认 开</color>
+  gamesetframeratedsc: |-
+
+    <color=#90caf9>┃机制：0 → 不限制；>0 → 目标帧率 = 最大值(10, 设置值)；垂直同步开启时会被覆盖。</color>
+    <color=#a5d6a7>┃范围 0~240 帧，默认 0</color>
+  gamesetpixelatedsc: |-
+
+    <color=#90caf9>┃机制：开关像素完美相机：开启按固定像素网格渲染，关闭则平滑缩放。</color>
+    <color=#a5d6a7>┃默认 开</color>
+  gamesetdarkerbackgrounddsc: |-
+
+    <color=#90caf9>┃机制：重新调暗全部背景墙颜色。</color>
+    <color=#a5d6a7>┃默认 关</color>
+  gamesetfastcameradsc: |-
+
+    <color=#90caf9>┃机制：摄像机直接锁定玩家（无平滑延迟）。</color>
+    <color=#a5d6a7>┃默认 关</color>
+  gamesetbloomdsc: |-
+
+    <color=#90caf9>┃机制：开关后处理泛光组件；强度由各层画面预设决定。</color>
+    <color=#a5d6a7>┃默认 开</color>
+  gamesetfilmgraindsc: |-
+
+    <color=#90caf9>┃机制：噪点强度 = 该层预设噪点 x 设置值（0~100%）；0% 为无噪点。</color>
+    <color=#a5d6a7>┃范围 0~100%，默认 100%</color>
+  gamesetbrightnessdsc: |-
+
+    <color=#90caf9>┃机制：后处理亮度 = 设置值（0~100%），只提高非纯黑像素。</color>
+    <color=#a5d6a7>┃范围 0~100%，默认 0%</color>
+  gamesetlineofsightcountdsc: |-
+
+    <color=#90caf9>┃机制：每帧从玩家 360° 均匀发射该数量射线（最远 50 格）生成视野遮挡；越高越精细但越吃性能。</color>
+    <color=#a5d6a7>┃范围 128~1024 条，默认 512</color>
+  gamesetscreenshakedsc: |-
+
+    <color=#90caf9>┃机制：全局镜头抖动倍率 = 设置值（0~100%）。</color>
+    <color=#a5d6a7>┃范围 0~100%，默认 100%</color>
+  gamesetcensorpaindsc: |-
+
+    <color=#90caf9>┃机制：疼痛屏蔽开关。</color>
+    <color=#a5d6a7>┃默认 关</color>
+  gamesetcensormooddsc: |-
+
+    <color=#90caf9>┃机制：情绪屏蔽开关。</color>
+    <color=#a5d6a7>┃默认 关</color>
+  gamesetalwaysexpanddsc: |-
+
+    <color=#90caf9>┃机制：悬停即展开描述常开。</color>
+    <color=#a5d6a7>┃默认 关</color>
+  gamesetshowhiddenmoodlesdsc: |-
+
+    <color=#90caf9>┃机制：状态图标常显开关。</color>
+    <color=#a5d6a7>┃默认 关</color>
+  gamesetitemfloatingdsc: |-
+
+    <color=#90caf9>┃机制：物品漂浮标志（掉落物短暂漂浮并带提示动画）。</color>
+    <color=#a5d6a7>┃默认 开</color>
+  gamesetclearerrecipesdsc: |-
+
+    <color=#90caf9>┃机制：配方列表配色开关。</color>
+    <color=#a5d6a7>┃默认 关</color>
+  gamesetinventoryuseleniencydsc: |-
+
+    <color=#90caf9>┃机制：轮盘缩放 > 该阈值才允许点击物品。</color>
+    <color=#a5d6a7>┃范围 0.1~0.99，默认 0.95</color>
+  gamesetautocolorfavouritedsc: |-
+
+    <color=#90caf9>┃机制：收藏物品自动着色开关。</color>
+    <color=#a5d6a7>┃默认 关</color>
+  gamesetskipintrodsc: |-
+
+    <color=#90caf9>┃机制：开场开关。</color>
+    <color=#a5d6a7>┃默认 关</color>
+  gamesetrpcdsc: |-
+
+    <color=#90caf9>┃机制：状态同步开关。</color>
+    <color=#a5d6a7>┃默认 开</color>
+  gamesethidemenuprogressiondsc: |-
+
+    <color=#90caf9>┃机制：标题进度装饰开关。</color>
+    <color=#a5d6a7>┃默认 关</color>
+  gamesetunitsdsc: |-
+
+    <color=#90caf9>┃机制：仅影响显示换算：公制 / 英制 / 芝士汉堡。</color>
+    <color=#a5d6a7>┃默认 公制</color>
+  gamesetdronevolumedsc: |-
+
+    <color=#90caf9>┃机制：情境氛围音 0~100%。</color>
+    <color=#a5d6a7>┃范围 0~100%，默认 100%</color>
+  gamesettrackintervaldsc: |-
+
+    <color=#90caf9>┃机制：10~1200 秒。</color>
+    <color=#a5d6a7>┃范围 10~1200 秒，默认 170 秒</color>
+  gamesetsadnessdistortiondsc: |-
+
+    <color=#90caf9>┃机制：音乐失真开关。</color>
+    <color=#a5d6a7>┃默认 开</color>
+  gamesetautojumpdsc: |-
+
+    <color=#90caf9>┃机制：跳跃连发开关。</color>
+    <color=#a5d6a7>┃默认 关</color>
+  gamesettogglelabelsdsc: |-
+
+    <color=#90caf9>┃机制：切换模式开关。</color>
+    <color=#a5d6a7>┃默认 关</color>
 pauseQuotes:
   normal:
     - |-
